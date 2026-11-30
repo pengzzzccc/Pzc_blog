@@ -149,8 +149,8 @@
     "name": "Celeste",
     "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/library_600x900.jpg",
     "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/header.jpg",
-    "playtimeMinutes": 566,
-    "lastPlayedAt": "2026-11-09T15:18:48.000Z"
+    "playtimeMinutes": 567,
+    "lastPlayedAt": "2026-11-12T15:09:19.000Z"
   },
   {
     "id": "524220",
@@ -248,8 +248,8 @@
     "name": "Aimlabs",
     "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/library_600x900.jpg",
     "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/header.jpg",
-    "playtimeMinutes": 1237,
-    "lastPlayedAt": "2026-11-09T13:33:00.000Z"
+    "playtimeMinutes": 1336,
+    "lastPlayedAt": "2026-11-28T13:19:50.000Z"
   },
   {
     "id": "753640",
@@ -268,6 +268,15 @@
     "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/header.jpg",
     "playtimeMinutes": 107,
     "lastPlayedAt": "2024-05-25T17:18:43.000Z"
+  },
+  {
+    "id": "870780",
+    "appid": 870780,
+    "name": "CONTROL Ultimate Edition",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870780/library_600x900.jpg",
+    "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870780/header.jpg",
+    "playtimeMinutes": 111,
+    "lastPlayedAt": "2026-11-14T08:23:10.000Z"
   },
   {
     "id": "881020",
@@ -338,8 +347,8 @@
     "name": "Apex Legends™",
     "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/library_600x900.jpg",
     "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/header.jpg",
-    "playtimeMinutes": 66932,
-    "lastPlayedAt": "2026-11-09T14:22:47.000Z"
+    "playtimeMinutes": 67763,
+    "lastPlayedAt": "2026-11-28T15:44:36.000Z"
   },
   {
     "id": "1188540",
@@ -556,6 +565,15 @@
     "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097560/header.jpg",
     "playtimeMinutes": 8,
     "lastPlayedAt": "2024-12-31T13:21:00.000Z"
+  },
+  {
+    "id": "4115450",
+    "appid": 4115450,
+    "name": "Phantom Blade Zero",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/library_600x900.jpg",
+    "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/header.jpg",
+    "playtimeMinutes": 424,
+    "lastPlayedAt": "2026-11-30T11:26:15.000Z"
   },
   {
     "id": "4197610",
