@@ -18,6 +18,15 @@
     "lastPlayedAt": "2023-08-27T13:15:48.000Z"
   },
   {
+    "id": "230410",
+    "appid": 230410,
+    "name": "Warframe",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/library_600x900.jpg",
+    "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/header.jpg",
+    "playtimeMinutes": 81,
+    "lastPlayedAt": "2026-12-12T12:03:29.000Z"
+  },
+  {
     "id": "236390",
     "appid": 236390,
     "name": "War Thunder",
@@ -248,8 +257,8 @@
     "name": "Aimlabs",
     "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/library_600x900.jpg",
     "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/header.jpg",
-    "playtimeMinutes": 1336,
-    "lastPlayedAt": "2026-11-28T13:19:50.000Z"
+    "playtimeMinutes": 1668,
+    "lastPlayedAt": "2026-12-09T13:13:51.000Z"
   },
   {
     "id": "753640",
@@ -347,8 +356,8 @@
     "name": "Apex Legends™",
     "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/library_600x900.jpg",
     "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/header.jpg",
-    "playtimeMinutes": 67763,
-    "lastPlayedAt": "2026-11-28T15:44:36.000Z"
+    "playtimeMinutes": 68899,
+    "lastPlayedAt": "2026-12-15T06:35:41.000Z"
   },
   {
     "id": "1188540",
@@ -549,6 +558,15 @@
     "lastPlayedAt": "2024-12-24T09:29:37.000Z"
   },
   {
+    "id": "2273430",
+    "appid": 2273430,
+    "name": "BlazBlue Entropy Effect",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/library_600x900.jpg",
+    "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273430/header.jpg",
+    "playtimeMinutes": 64,
+    "lastPlayedAt": "2026-12-04T12:45:30.000Z"
+  },
+  {
     "id": "2358720",
     "appid": 2358720,
     "name": "Black Myth: Wukong",
@@ -572,8 +590,8 @@
     "name": "Phantom Blade Zero",
     "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/library_600x900.jpg",
     "coverFallback": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/header.jpg",
-    "playtimeMinutes": 424,
-    "lastPlayedAt": "2026-11-30T11:26:15.000Z"
+    "playtimeMinutes": 602,
+    "lastPlayedAt": "2026-12-09T13:09:26.000Z"
   },
   {
     "id": "4197610",

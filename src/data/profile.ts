@@ -9,6 +9,7 @@ export const profile = {
   name: { zh: '彭沾慈', en: 'Peng Zhanci' } as Localized,
   avatar: '/avatar.jpg',
   location: { zh: '悉尼', en: 'Sydney' } as Localized,
+  email: 'pengzhanci2005@gmail.com',
   /** 一句话定位 */
   tagline: {
     zh: '游戏策划（系统 / 玩法）· Gameplay 开发',
@@ -70,6 +71,6 @@ export const profile = {
     { label: 'GitHub', url: 'https://github.com/pengzzzccc', icon: 'github' },
     { label: 'itch.io', url: 'https://pengzzzccc.itch.io', icon: 'itch' },
     { label: 'Steam', url: 'https://steamcommunity.com/profiles/76561199160274340/', icon: 'steam' },
-    { label: 'Email', url: 'mailto:pengzhanci2005@gmail.com', icon: 'mail' },
+    { label: 'pengzhanci2005@gmail.com', url: 'mailto:pengzhanci2005@gmail.com', icon: 'mail' },
   ] as { label: string; url: string; icon: 'github' | 'itch' | 'steam' | 'mail' }[],
 };

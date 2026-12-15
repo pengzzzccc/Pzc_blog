@@ -40,11 +40,24 @@ const cardClass =
       <div class="max-w-2xl flex-1">
         <h1 class="text-4xl font-bold tracking-tight text-neutral-900 sm:text-5xl dark:text-neutral-50">{name}</h1>
         {
-          location && (
-            <p class="mt-2 flex items-center gap-1 text-sm text-neutral-600 dark:text-neutral-400">
-              <Icon name="pin" class="size-4" />
-              {location}
-            </p>
+          (location || profile.email) && (
+            <div class="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-neutral-600 dark:text-neutral-400">
+              {location && (
+                <span class="inline-flex items-center gap-1">
+                  <Icon name="pin" class="size-4" />
+                  {location}
+                </span>
+              )}
+              {profile.email && (
+                <a
+                  href={`mailto:${profile.email}`}
+                  class="inline-flex items-center gap-1 transition hover:text-neutral-900 dark:hover:text-neutral-100"
+                >
+                  <Icon name="mail" class="size-4" />
+                  {profile.email}
+                </a>
+              )}
+            </div>
           )
         }
         {tagline ? <p class="mt-3 text-lg font-medium text-accent-600 dark:text-neutral-100">{tagline}</p> : <DevHint class="mt-3">在 src/data/profile.ts 的 tagline 写一句话定位</DevHint>}
